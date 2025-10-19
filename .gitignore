@@ -1,0 +1,128 @@
+########################
+# .NET / C# general
+########################
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.dbmdl
+*.jfm
+*.pdb
+*.cache
+*.log
+*.tlog
+*.vsp
+*.vspx
+*.vspscc
+*.vsscc
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+*.ncrunch*
+*.localhistory
+*.orig
+
+########################
+# Visual Studio / JetBrains
+########################
+.vs/
+.idea/
+*.DotSettings.user
+
+########################
+# Test & coverage
+########################
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+*.codecov
+*.opencover.xml
+
+########################
+# NuGet / Packages
+########################
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.dll.config
+
+########################
+# Build output
+########################
+/src/**/bin/
+/src/**/obj/
+/tests/**/bin/
+/tests/**/obj/
+/**/publish/
+/**/out/
+/**/dist/
+
+########################
+# Tools & IDEs
+########################
+.vscode/
+.vscode-test/
+*.sln.iml
+ReSharperReports/
+resharper-cache/
+ncrunch/
+*.nunit.xml
+
+########################
+# OS-specific
+########################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+########################
+# WSL / editor specific
+########################
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+########################
+# GitHub & tooling
+########################
+.github/workflows/*.log
+*.env
+.env.local
+.env.*.local
+
+########################
+# Optional extras
+########################
+# Rider / JetBrains cache
+.idea/
+*.dotCover
+# VS Code launch / tasks
+.vscode/
+# local NuGet cache
+~/.nuget/
+
